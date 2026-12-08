@@ -1168,3 +1168,439 @@ for i in x:
 
 print(count)
 
+
+
+12\.**Write a program to check whether the given strings are anagrams or not.**
+
+
+
+**Input Format**
+
+
+
+**Input consists of 2 string.**
+
+
+
+**Constraints**
+
+
+
+**No constraints**
+
+
+
+**Output Format**
+
+
+
+**Output should print "Strings are anagrams" or "Strings aren't anagrams".**
+
+
+
+**Sample Input 0**
+
+
+
+**recitals**
+
+**articles**
+
+**Sample Output 0**
+
+
+
+**Strings are anagrams**
+
+**Sample Input 1**
+
+
+
+**book**
+
+**cook**
+
+**Sample Output 1**
+
+
+
+**Strings aren't anagrams**
+
+
+
+PROGRAM:
+
+s1=input()
+
+s2=input()
+
+if sorted(s1)==sorted(s2):
+
+&#x20;   print("Strings are anagrams")
+
+else:
+
+&#x20;   print("Strings aren't anagrams")
+
+
+
+13\.**A furnishing company is manufacturing a new collection of curtains. The curtains are of two colors aqua(a) and black (b). The curtains color is represented as a string(str) consisting of a’s and b’s of length N. Then, they are packed (substring) into L number of curtains in each box. The box with the maximum number of ‘aqua’ (a) color curtains is labeled. The task here is to find the number of ‘aqua’ color curtains in the labeled box.**
+
+
+
+**Note :**
+
+
+
+&#x20;      **If ‘L’ is not a multiple of N, the remaining number of curtains should be considered as a substring too. In simple words, after dividing the curtain in sets of ‘L’, any curtains left will be another set(refer example 1)**
+
+**Input Format**
+
+
+
+**The input format for testing**
+
+
+
+**The candidate has to write the code to accept two inputs separated by a new line.**
+
+
+
+**First input- Accept string that contains character a and b only**
+
+
+
+**Second input- Accept value for N(Positive integer number)**
+
+
+
+**Example 1:**
+
+
+
+**Input :**
+
+
+
+**bbbaaababa -> Value of str**
+
+
+
+**3 -> Value of L**
+
+
+
+**Output:**
+
+
+
+**3 -> Maximum number of a’s**
+
+
+
+**Explanation:**
+
+
+
+**From the input given above.**
+
+
+
+**Dividing the string into sets of 3 characters each**
+
+
+
+**Set 1: {b,b,b}**
+
+
+
+**Set 2: {a,a,a}**
+
+
+
+**Set 3: {b,a,b}**
+
+
+
+**Set 4: {a} -> leftover characters also as taken as another set**
+
+
+
+**Among all the sets, Set 2 has more number of a’s. The number of a’s in set 2 is 3.**
+
+
+
+**Hence, the output is 3.**
+
+
+
+**Example 2:**
+
+
+
+**Input :**
+
+
+
+**abbbaabbb -> Value of str**
+
+
+
+**5 -> Value of L**
+
+
+
+**Output:**
+
+
+
+**2 -> Maximum number of a’s**
+
+
+
+**Explanation:**
+
+
+
+**From the input given above,**
+
+
+
+**Dividing the string into sets of 5 characters each.**
+
+
+
+**Set 1: {a,b,b,b,b}**
+
+
+
+**Set 2: {a,a,b,b,b}**
+
+
+
+**Among both the sets, set 2 has more number of a’s. The number of a’s in set 2 is 2.**
+
+
+
+**Hence, the output is 2.**
+
+
+
+**Constraints**
+
+
+
+**1<=L<=10**
+
+
+
+**1<=N<=50**
+
+
+
+**Output Format**
+
+
+
+**The output should be a positive integer number of print the message(if any) given in the problem statement.(Check the output in Example 1, Example 2).**
+
+
+
+**Sample Input 0**
+
+
+
+**baabaaab**
+
+**4**
+
+**Sample Output 0**
+
+
+
+**The Maximum number of a's is 003...**
+
+**Sample Input 1**
+
+
+
+**baaaabbbbaaab**
+
+**2**
+
+**Sample Output 1**
+
+
+
+**The Maximum number of a's is 02...**
+
+
+
+PROGRAM:
+
+s = input()
+
+L = int(input())
+
+maximum = 0
+
+for i in range(0, len(s), L):
+
+&#x20;   count = s\[i:i+L].count('a')
+
+&#x20;   if count > maximum:
+
+&#x20;       maximum = count
+
+if maximum >= 3:
+
+&#x20;   print("The Maximum number of a's is 00" + str(maximum) + "...")
+
+else:
+
+&#x20;   print("The Maximum number of a's is 0" + str(maximum) + "...")
+
+
+
+14\.**Write a program to sort the given string.**
+
+
+
+**Input Format**
+
+
+
+**Input consists of 1 string.**
+
+
+
+**Constraints**
+
+
+
+**No Constraints**
+
+
+
+**Output Format**
+
+
+
+**Output print the ascending order of given string.**
+
+
+
+**Sample Input 0**
+
+
+
+**god**
+
+**Sample Output 0**
+
+
+
+**The sorted string is dgo**
+
+
+
+PROGRAM:
+
+s = input()
+
+s = sorted(s)
+
+print("The sorted string is", "".join(s))
+
+
+
+15\.**Sheela wants to find the common data in the two different lists. Could you please help to find it and implement the program. Both lists are non Duplicate data**
+
+
+
+**Note-if the data are not found from the list return the Statement Data Not found.**
+
+
+
+**Input Format**
+
+
+
+**First Input Corresponds to the array size. Second Input Corresponds to the array elements of arr1. Third Input corresponds to the array elements of arr2.**
+
+
+
+**Constraints**
+
+
+
+**No Constraints**
+
+
+
+**Output Format**
+
+
+
+**Find the common datas from the two lists.**
+
+
+
+**Sample Input 0**
+
+
+
+**4**
+
+**a b e f**
+
+**e d h a**
+
+**Sample Output 0**
+
+
+
+**The Common data are a e**
+
+**Sample Input 1**
+
+
+
+**4**
+
+**m o d g**
+
+**a b c e**
+
+**Sample Output 1**
+
+
+
+**Data Not Found**
+
+
+
+PROGRAM:
+
+n = int(input())
+
+arr1 = input().split()
+
+arr2 = input().split()
+
+common = \[]
+
+for i in arr1:
+
+&#x20;   if i in arr2:
+
+&#x20;       common.append(i)
+
+if len(common) > 0:
+
+&#x20;   print("The Common data are", \*common)
+
+else:
+
+&#x20;   print("Data Not Found")
+
